@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-29T21:14:11.513448+00:00",
+  "generatedUtc": "2026-11-29T21:29:21.405169+00:00",
   "airports": {
     "EGJB": {
       "metar": {
@@ -48,19 +48,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 292050Z 23005KT 9999 MIFG NSC 06/05 Q1024",
+        "raw": "METAR EGHI 292120Z VRB01KT 9999 R20/0750D MIFG NSC 05/05 Q1024",
         "category": "VFR",
-        "windDirection": 230,
-        "windSpeedKt": 5,
+        "windDirection": "VRB",
+        "windSpeedKt": 1,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
-        "temperatureC": 6,
+        "temperatureC": 5,
         "dewpointC": 5,
         "qnhHpa": 1024,
         "cloudText": "SKC",
         "weather": "MIFG",
-        "observedUtc": 1795985400
+        "observedUtc": 1795987200
       },
       "taf": {
         "raw": "TAF EGHI 291958Z 2921/3006 22006KT 9999 FEW025 TEMPO 2921/3006 3000 BR MIFG PROB40 2921/3006 0300 FG VV/// PROB30 TEMPO 2921/3006 SHRA",
