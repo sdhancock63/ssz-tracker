@@ -1,6 +1,6 @@
 {
-  "generatedUtc": "2026-12-01T17:30:00.416409+00:00",
-  "time": 1796146192,
+  "generatedUtc": "2026-12-01T17:35:03.450276+00:00",
+  "time": 1796146493,
   "count": 1,
   "aircraft": [
     {
@@ -9,12 +9,12 @@
       "icao24": "424b86",
       "callsign": "SSZ3",
       "country": "United Kingdom",
-      "longitude": -1.2795,
-      "latitude": 51.0798,
-      "onGround": false,
-      "track": 212.26,
-      "altitudeFeet": 2475,
-      "speedKnots": 167
+      "longitude": -1.3583,
+      "latitude": 50.9475,
+      "onGround": true,
+      "track": 199.69,
+      "altitudeFeet": null,
+      "speedKnots": 30
     }
   ]
 }
