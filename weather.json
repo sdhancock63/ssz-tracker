@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-01T16:44:33.932092+00:00",
+  "generatedUtc": "2026-12-01T16:59:44.214244+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 011620Z 18014KT 9999 -RA FEW004 BKN012 BKN025 13/13 Q1020",
+        "raw": "METAR EGJB 011650Z 19015KT 9999 VCSH FEW005 SCT008 BKN011 13/13 Q1020",
         "category": "MVFR",
-        "windDirection": 180,
-        "windSpeedKt": 14,
+        "windDirection": 190,
+        "windSpeedKt": 15,
         "windGustKt": null,
         "visibilityText": "10 km+",
-        "ceilingFt": 1200,
+        "ceilingFt": 1100,
         "temperatureC": 13,
         "dewpointC": 13,
         "qnhHpa": 1020,
-        "cloudText": "FEW004 BKN012 BKN025",
-        "weather": "-RA",
-        "observedUtc": 1796142000
+        "cloudText": "FEW005 SCT008 BKN011",
+        "weather": "VCSH",
+        "observedUtc": 1796143800
       },
       "taf": {
         "raw": "TAF EGJB 011400Z 0115/0124 18016G28KT 9999 BKN006 TEMPO 0115/0118 7000 RA BECMG 0116/0118 20013KT BKN014 TEMPO 0118/0124 5000 -RA BR BKN007",
@@ -70,19 +70,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 011620Z AUTO 22016KT 9999 -RA OVC006/// //////TCU 14/13 Q1018",
+        "raw": "METAR EGHI 011650Z AUTO 22015G25KT 7000 -RA OVC006/// //////TCU 14/13 Q1018",
         "category": "IFR",
         "windDirection": 220,
-        "windSpeedKt": 16,
-        "windGustKt": null,
-        "visibilityText": "10 km+",
+        "windSpeedKt": 15,
+        "windGustKt": 25,
+        "visibilityText": "7.0 km",
         "ceilingFt": 600,
         "temperatureC": 14,
         "dewpointC": 13,
         "qnhHpa": 1018,
         "cloudText": "OVC006",
         "weather": "-RA",
-        "observedUtc": 1796142000
+        "observedUtc": 1796143800
       },
       "taf": {
         "raw": "TAF EGHI 011356Z 0115/0124 21018G28KT 9999 SCT008 BKN012 TEMPO 0115/0124 6000 RA -RADZ BKN007 PROB30 TEMPO 0115/0117 4000 RADZ BR",
@@ -126,19 +126,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 011620Z 20016KT 9999 FEW013 14/12 Q1011",
+        "raw": "METAR EGNX 011650Z 20017KT 9999 SCT015 14/12 Q1011",
         "category": "VFR",
         "windDirection": 200,
-        "windSpeedKt": 16,
+        "windSpeedKt": 17,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
         "temperatureC": 14,
         "dewpointC": 12,
         "qnhHpa": 1011,
-        "cloudText": "FEW013",
+        "cloudText": "SCT015",
         "weather": "NOSIG",
-        "observedUtc": 1796142000
+        "observedUtc": 1796143800
       },
       "taf": {
         "raw": "TAF AMD EGNX 011431Z 0114/0212 19014KT 9999 SCT018 TEMPO 0114/0206 20018G30KT TEMPO 0114/0124 BKN012 PROB30 TEMPO 0114/0124 6000 -RADZ TEMPO 0200/0212 6000 RA -RADZ BKN012 PROB30 TEMPO 0202/0212 3000 +RA RADZ BKN006 BECMG 0206/0209 36008KT",
