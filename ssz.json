@@ -1,6 +1,6 @@
 {
-  "generatedUtc": "2026-12-03T16:47:24.155756+00:00",
-  "time": 1796316440,
+  "generatedUtc": "2026-12-03T16:52:26.261516+00:00",
+  "time": 1796316741,
   "count": 2,
   "aircraft": [
     {
@@ -9,12 +9,12 @@
       "icao24": "424b86",
       "callsign": "SSZ9C",
       "country": "United Kingdom",
-      "longitude": -1.4037,
-      "latitude": 50.8658,
-      "onGround": false,
-      "track": 19.33,
-      "altitudeFeet": 1150,
-      "speedKnots": 181
+      "longitude": -1.3584,
+      "latitude": 50.9535,
+      "onGround": true,
+      "track": 39.38,
+      "altitudeFeet": null,
+      "speedKnots": 2
     },
     {
       "registration": "M-SPEC",
@@ -22,12 +22,12 @@
       "icao24": "424c5c",
       "callsign": "SSZ3",
       "country": "United Kingdom",
-      "longitude": -1.359,
-      "latitude": 50.9506,
+      "longitude": -1.3581,
+      "latitude": 50.9537,
       "onGround": true,
-      "track": 312.19,
+      "track": 73.12,
       "altitudeFeet": null,
-      "speedKnots": 10
+      "speedKnots": 0
     }
   ]
 }
