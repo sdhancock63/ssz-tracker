@@ -1,7 +1,7 @@
 {
-  "generatedUtc": "2026-12-03T16:52:26.261516+00:00",
-  "time": 1796316741,
-  "count": 2,
+  "generatedUtc": "2026-12-03T16:57:28.350043+00:00",
+  "time": 1796316760,
+  "count": 1,
   "aircraft": [
     {
       "registration": "M-SPEK",
@@ -9,25 +9,12 @@
       "icao24": "424b86",
       "callsign": "SSZ9C",
       "country": "United Kingdom",
-      "longitude": -1.3584,
-      "latitude": 50.9535,
+      "longitude": -1.3583,
+      "latitude": 50.9534,
       "onGround": true,
-      "track": 39.38,
+      "track": 174.38,
       "altitudeFeet": null,
-      "speedKnots": 2
-    },
-    {
-      "registration": "M-SPEC",
-      "aircraftType": "King Air 360",
-      "icao24": "424c5c",
-      "callsign": "SSZ3",
-      "country": "United Kingdom",
-      "longitude": -1.3581,
-      "latitude": 50.9537,
-      "onGround": true,
-      "track": 73.12,
-      "altitudeFeet": null,
-      "speedKnots": 0
+      "speedKnots": 1
     }
   ]
 }
