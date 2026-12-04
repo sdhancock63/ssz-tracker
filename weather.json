@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-04T18:25:44.221567+00:00",
+  "generatedUtc": "2026-12-04T18:40:51.575980+00:00",
   "airports": {
     "EGJB": {
       "metar": {
@@ -37,19 +37,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 041750Z AUTO 09001KT 9999 FEW014 BKN038 11/10 Q1035",
-        "category": "VFR",
-        "windDirection": 90,
-        "windSpeedKt": 1,
+        "raw": "METAR EGHI 041820Z AUTO VRB02KT 9999 BKN009 10/10 Q1035",
+        "category": "IFR",
+        "windDirection": "VRB",
+        "windSpeedKt": 2,
         "windGustKt": null,
         "visibilityText": "10 km+",
-        "ceilingFt": 3800,
-        "temperatureC": 11,
+        "ceilingFt": 900,
+        "temperatureC": 10,
         "dewpointC": 10,
         "qnhHpa": 1035,
-        "cloudText": "FEW014 BKN038",
+        "cloudText": "BKN009",
         "weather": "NOSIG",
-        "observedUtc": 1796406600
+        "observedUtc": 1796408400
       },
       "taf": {
         "raw": "TAF EGHI 041700Z 0418/0503 09005KT 9999 SCT010 TEMPO 0418/0420 9000 BKN007 PROB30 0420/0424 1200 BR MIFG PROB30 0500/0503 0300 FG VV///",
@@ -104,19 +104,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 041750Z 18003KT 150V240 9999 BKN013 09/09 Q1034",
+        "raw": "METAR EGNX 041820Z VRB02KT 9999 BKN012 09/08 Q1034",
         "category": "MVFR",
-        "windDirection": 180,
-        "windSpeedKt": 3,
+        "windDirection": "VRB",
+        "windSpeedKt": 2,
         "windGustKt": null,
         "visibilityText": "10 km+",
-        "ceilingFt": 1300,
+        "ceilingFt": 1200,
         "temperatureC": 9,
-        "dewpointC": 9,
+        "dewpointC": 8,
         "qnhHpa": 1034,
-        "cloudText": "BKN013",
+        "cloudText": "BKN012",
         "weather": "NOSIG",
-        "observedUtc": 1796406600
+        "observedUtc": 1796408400
       },
       "taf": {
         "raw": "TAF EGNX 041700Z 0418/0518 16005KT 9999 BKN012 BECMG 0418/0421 3000 BR BKN004 PROB30 TEMPO 0422/0510 0300 DZ FG BKN001 BECMG 0510/0513 9999 NSW SCT008 TEMPO 0513/0518 9000 BKN008",
