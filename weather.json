@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-04T18:10:37.523321+00:00",
+  "generatedUtc": "2026-12-04T18:25:44.221567+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 041750Z 14012KT CAVOK 11/09 Q1033",
+        "raw": "METAR EGJB 041820Z 14010KT CAVOK 11/09 Q1034",
         "category": "VFR",
         "windDirection": 140,
-        "windSpeedKt": 12,
+        "windSpeedKt": 10,
         "windGustKt": null,
         "visibilityText": "CAVOK",
         "ceilingFt": null,
         "temperatureC": 11,
         "dewpointC": 9,
-        "qnhHpa": 1033,
+        "qnhHpa": 1034,
         "cloudText": "SKC",
         "weather": "NOSIG",
-        "observedUtc": 1796406600
+        "observedUtc": 1796408400
       },
       "taf": {
         "raw": "TAF EGJB 041702Z 0418/0503 13012KT 9999 FEW004",
