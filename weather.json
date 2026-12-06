@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-06T16:53:30.996150+00:00",
+  "generatedUtc": "2026-12-06T17:08:50.513085+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 061620Z 07008KT 9999 BKN020 08/05 Q1037",
+        "raw": "METAR EGJB 061650Z 06009KT 020V090 9999 BKN020 08/04 Q1038",
         "category": "MVFR",
-        "windDirection": 70,
-        "windSpeedKt": 8,
+        "windDirection": 60,
+        "windSpeedKt": 9,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": 2000,
         "temperatureC": 8,
-        "dewpointC": 5,
-        "qnhHpa": 1037,
+        "dewpointC": 4,
+        "qnhHpa": 1038,
         "cloudText": "BKN020",
         "weather": "NOSIG",
-        "observedUtc": 1796574000
+        "observedUtc": 1796575800
       },
       "taf": {
         "raw": "TAF EGJB 061400Z 0615/0624 09010KT 9999 SCT012 BKN022 PROB30 TEMPO 0615/0618 BKN012",
@@ -48,19 +48,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 061620Z AUTO 09006KT 9999 OVC016 09/06 Q1040",
+        "raw": "METAR EGHI 061650Z AUTO 10005KT 060V130 9999 OVC015 09/06 Q1040",
         "category": "MVFR",
-        "windDirection": 90,
-        "windSpeedKt": 6,
+        "windDirection": 100,
+        "windSpeedKt": 5,
         "windGustKt": null,
         "visibilityText": "10 km+",
-        "ceilingFt": 1600,
+        "ceilingFt": 1500,
         "temperatureC": 9,
         "dewpointC": 6,
         "qnhHpa": 1040,
-        "cloudText": "OVC016",
+        "cloudText": "OVC015",
         "weather": "NOSIG",
-        "observedUtc": 1796574000
+        "observedUtc": 1796575800
       },
       "taf": {
         "raw": "TAF AMD EGHI 061558Z 0616/0624 VRB03KT 9999 BKN016 TEMPO 0616/0618 BKN014",
@@ -93,19 +93,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 061620Z 13004KT 1600 -DZ BR BKN002 09/09 Q1040",
+        "raw": "METAR EGNX 061650Z 14003KT 1200 -DZ BR SCT002 BKN010 09/09 Q1040",
         "category": "LIFR",
-        "windDirection": 130,
-        "windSpeedKt": 4,
+        "windDirection": 140,
+        "windSpeedKt": 3,
         "windGustKt": null,
-        "visibilityText": "1600 m",
-        "ceilingFt": 200,
+        "visibilityText": "1200 m",
+        "ceilingFt": 1000,
         "temperatureC": 9,
         "dewpointC": 9,
         "qnhHpa": 1040,
-        "cloudText": "BKN002",
+        "cloudText": "SCT002 BKN010",
         "weather": "-DZ BR",
-        "observedUtc": 1796574000
+        "observedUtc": 1796575800
       },
       "taf": {
         "raw": "TAF EGNX 061103Z 0612/0712 VRB04KT 0300 FG OVC002 PROB30 TEMPO 0612/0615 2000 BR BKN005 BECMG 0615/0618 2000 BR BKN005 PROB30 TEMPO 0616/0618 6000 NSW BKN016 BECMG 0618/0621 BKN018 PROB30 TEMPO 0618/0703 6000 NSW PROB30 TEMPO 0621/0624 BKN014 BECMG 0703/0706 7000 NSW BECMG 0709/0712 9999",
