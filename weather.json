@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-11T09:50:20.964567+00:00",
+  "generatedUtc": "2026-12-11T10:05:27.498383+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 110920Z 31010KT 9999 FEW017 BKN040 11/07 Q1020",
+        "raw": "METAR EGJB 110950Z 30009KT 9999 FEW019 BKN037 11/07 Q1021",
         "category": "VFR",
-        "windDirection": 310,
-        "windSpeedKt": 10,
+        "windDirection": 300,
+        "windSpeedKt": 9,
         "windGustKt": null,
         "visibilityText": "10 km+",
-        "ceilingFt": 4000,
+        "ceilingFt": 3700,
         "temperatureC": 11,
         "dewpointC": 7,
-        "qnhHpa": 1020,
-        "cloudText": "FEW017 BKN040",
+        "qnhHpa": 1021,
+        "cloudText": "FEW019 BKN037",
         "weather": "NOSIG",
-        "observedUtc": 1796980800
+        "observedUtc": 1796982600
       },
       "taf": {
         "raw": "TAF EGJB 110757Z 1109/1118 32012KT 9999 SCT035 PROB30 TEMPO 1109/1118 9000 -SHRA BKN014",
@@ -48,19 +48,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 110920Z 01004KT 9999 SCT034 08/06 Q1019",
+        "raw": "METAR EGHI 110950Z 02004KT 360V060 9999 FEW020 SCT034 08/05 Q1020",
         "category": "VFR",
-        "windDirection": 10,
+        "windDirection": 20,
         "windSpeedKt": 4,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
         "temperatureC": 8,
-        "dewpointC": 6,
-        "qnhHpa": 1019,
-        "cloudText": "SCT034",
+        "dewpointC": 5,
+        "qnhHpa": 1020,
+        "cloudText": "FEW020 SCT034",
         "weather": "NOSIG",
-        "observedUtc": 1796980800
+        "observedUtc": 1796982600
       },
       "taf": {
         "raw": "TAF EGHI 110755Z 1109/1118 02004KT 9999 SCT035 PROB30 TEMPO 1109/1112 7000 -RADZ BKN009",
@@ -93,19 +93,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 110920Z 29004KT CAVOK 02/M01 Q1019",
+        "raw": "METAR EGNX 110950Z 28005KT CAVOK 03/M01 Q1019",
         "category": "VFR",
-        "windDirection": 290,
-        "windSpeedKt": 4,
+        "windDirection": 280,
+        "windSpeedKt": 5,
         "windGustKt": null,
         "visibilityText": "CAVOK",
         "ceilingFt": null,
-        "temperatureC": 2,
+        "temperatureC": 3,
         "dewpointC": -1,
         "qnhHpa": 1019,
         "cloudText": "SKC",
         "weather": "NOSIG",
-        "observedUtc": 1796980800
+        "observedUtc": 1796982600
       },
       "taf": {
         "raw": "TAF EGNX 110457Z 1106/1206 36005KT 9999 SCT025 PROB30 1117/1124 8000 TEMPO 1200/1206 8000 PROB30 1200/1206 3000 BR",
