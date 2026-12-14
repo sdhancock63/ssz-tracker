@@ -1,6 +1,20 @@
 {
-  "generatedUtc": "2026-12-13T07:49:25.321537+00:00",
-  "time": 1797148160,
-  "count": 0,
-  "aircraft": []
+  "generatedUtc": "2026-12-14T10:17:41.654204+00:00",
+  "time": 1797243451,
+  "count": 1,
+  "aircraft": [
+    {
+      "registration": "M-SPEC",
+      "aircraftType": "King Air 360",
+      "icao24": "424c5c",
+      "callsign": "SSZ6",
+      "country": "United Kingdom",
+      "longitude": -2.4583,
+      "latitude": 49.5314,
+      "onGround": false,
+      "track": 127.87,
+      "altitudeFeet": 4200,
+      "speedKnots": 262
+    }
+  ]
 }
