@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-16T15:09:22.898992+00:00",
+  "generatedUtc": "2026-12-16T15:24:31.636825+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 161450Z 17018KT 9999 VCSH FEW022 BKN037 13/11 Q1011",
-        "category": "VFR",
-        "windDirection": 170,
-        "windSpeedKt": 18,
+        "raw": "METAR EGJB 161520Z 18015KT 9999 -RA FEW019 BKN021 BKN037 12/11 Q1010",
+        "category": "MVFR",
+        "windDirection": 180,
+        "windSpeedKt": 15,
         "windGustKt": null,
         "visibilityText": "10 km+",
-        "ceilingFt": 3700,
-        "temperatureC": 13,
+        "ceilingFt": 2100,
+        "temperatureC": 12,
         "dewpointC": 11,
-        "qnhHpa": 1011,
-        "cloudText": "FEW022 BKN037",
-        "weather": "VCSH",
-        "observedUtc": 1797432600
+        "qnhHpa": 1010,
+        "cloudText": "FEW019 BKN021 BKN037",
+        "weather": "-RA",
+        "observedUtc": 1797434400
       },
       "taf": {
         "raw": "TAF EGJB 161359Z 1615/1624 18018KT 9999 FEW007 SCT014 BECMG 1615/1618 32008KT 9000 RA BKN011 PROB30 TEMPO 1615/1616 19021G32KT PROB30 TEMPO 1615/1621 4000 RADZ FEW004 BKN008 BECMG 1619/1622 9999 NSW FEW010 SCT020 BKN030 PROB30 TEMPO 1622/1624 8000 SHRA BKN018TCU",
