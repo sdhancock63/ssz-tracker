@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-18T20:09:47.555697+00:00",
+  "generatedUtc": "2026-12-18T20:25:01.926849+00:00",
   "airports": {
     "EGJB": {
       "metar": {
@@ -18,44 +18,33 @@
         "observedUtc": 1797623400
       },
       "taf": {
-        "raw": "TAF EGJB 181656Z 1818/1903 21015KT 9999 SCT022 BECMG 1820/1822 20020KT 8000 -RA FEW010 BKN014 TEMPO 1821/1903 18022G35KT 4000 +RA FEW008 BKN010 PROB30 TEMPO 1822/1903 18028G45KT BKN005",
-        "issuedUtc": "2026-12-18T16:56:00.000Z",
+        "raw": "TAF EGJB 181957Z 1821/1906 18018KT 9999 -RA BKN020 TEMPO 1821/1902 18020G30KT 4000 +RA FEW008 BKN010 PROB40 TEMPO 1823/1902 18028G45KT BKN005 BECMG 1901/1903 24017G27KT NSW PROB30 TEMPO 1902/1906 7000 SHRA BKN015TCU",
+        "issuedUtc": "2026-12-18T19:57:00.000Z",
         "periods": [
           {
-            "timeLabel": "18/1800Z",
-            "category": "VFR",
-            "windDirection": 210,
-            "windSpeedKt": 15,
+            "timeLabel": "18/2100Z",
+            "category": "MVFR",
+            "windDirection": 180,
+            "windSpeedKt": 18,
             "windGustKt": null,
             "visibilityText": "10 km+",
-            "ceilingFt": null,
-            "weather": "SCT022",
-            "change": null
-          },
-          {
-            "timeLabel": "18/2000Z",
-            "category": "MVFR",
-            "windDirection": 200,
-            "windSpeedKt": 20,
-            "windGustKt": null,
-            "visibilityText": "8.0 km",
-            "ceilingFt": 1400,
+            "ceilingFt": 2000,
             "weather": "-RA",
-            "change": "BECMG"
+            "change": null
           },
           {
             "timeLabel": "18/2100Z",
             "category": "IFR",
             "windDirection": 180,
-            "windSpeedKt": 22,
-            "windGustKt": 35,
+            "windSpeedKt": 20,
+            "windGustKt": 30,
             "visibilityText": "4000 m",
             "ceilingFt": 1000,
             "weather": "+RA",
             "change": "TEMPO"
           },
           {
-            "timeLabel": "18/2200Z",
+            "timeLabel": "18/2300Z",
             "category": "IFR",
             "windDirection": 180,
             "windSpeedKt": 28,
@@ -63,6 +52,28 @@
             "visibilityText": "",
             "ceilingFt": 500,
             "weather": "BKN005",
+            "change": "TEMPO"
+          },
+          {
+            "timeLabel": "19/0100Z",
+            "category": "MVFR",
+            "windDirection": 240,
+            "windSpeedKt": 17,
+            "windGustKt": 27,
+            "visibilityText": "10 km+",
+            "ceilingFt": 2000,
+            "weather": "NSW",
+            "change": "BECMG"
+          },
+          {
+            "timeLabel": "19/0200Z",
+            "category": "MVFR",
+            "windDirection": null,
+            "windSpeedKt": null,
+            "windGustKt": null,
+            "visibilityText": "7.0 km",
+            "ceilingFt": 1500,
+            "weather": "SHRA",
             "change": "TEMPO"
           }
         ]
@@ -85,30 +96,19 @@
         "observedUtc": 1797623400
       },
       "taf": {
-        "raw": "TAF EGHI 181701Z 1818/1903 17005KT 9999 SCT025 PROB30 TEMPO 1818/1822 7000 SHRA BKN014 BECMG 1821/1903 18015G28KT TEMPO 1822/1903 6000 RA BKN012 PROB30 TEMPO 1900/1903 18020G38KT 3000 +RA BKN008",
-        "issuedUtc": "2026-12-18T17:01:00.000Z",
+        "raw": "TAF EGHI 182001Z 1821/1906 18007KT 9999 SCT025 BECMG 1821/1824 18015G28KT TEMPO 1822/1904 6000 RA SHRA BKN014 PROB30 TEMPO 1900/1904 18020G38KT 3000 +RA BKN008 TEMPO 1904/1906 6000 SHRA",
+        "issuedUtc": "2026-12-18T20:01:00.000Z",
         "periods": [
           {
-            "timeLabel": "18/1800Z",
+            "timeLabel": "18/2100Z",
             "category": "VFR",
-            "windDirection": 170,
-            "windSpeedKt": 5,
+            "windDirection": 180,
+            "windSpeedKt": 7,
             "windGustKt": null,
             "visibilityText": "10 km+",
             "ceilingFt": null,
             "weather": "SCT025",
             "change": null
-          },
-          {
-            "timeLabel": "18/1800Z",
-            "category": "MVFR",
-            "windDirection": null,
-            "windSpeedKt": null,
-            "windGustKt": null,
-            "visibilityText": "7.0 km",
-            "ceilingFt": 1400,
-            "weather": "SHRA",
-            "change": "TEMPO"
           },
           {
             "timeLabel": "18/2100Z",
@@ -128,8 +128,8 @@
             "windSpeedKt": null,
             "windGustKt": null,
             "visibilityText": "6.0 km",
-            "ceilingFt": 1200,
-            "weather": "RA",
+            "ceilingFt": 1400,
+            "weather": "RA SHRA",
             "change": "TEMPO"
           },
           {
@@ -141,6 +141,17 @@
             "visibilityText": "3000 m",
             "ceilingFt": 800,
             "weather": "+RA",
+            "change": "TEMPO"
+          },
+          {
+            "timeLabel": "19/0400Z",
+            "category": "MVFR",
+            "windDirection": null,
+            "windSpeedKt": null,
+            "windGustKt": null,
+            "visibilityText": "6.0 km",
+            "ceilingFt": null,
+            "weather": "SHRA",
             "change": "TEMPO"
           }
         ]
