@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-19T14:54:29.691746+00:00",
+  "generatedUtc": "2026-12-19T15:09:39.269594+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 191420Z 18021KT 9000 -SHRA FEW015CB SCT018 BKN028 09/08 Q0974 RESHRA",
+        "raw": "METAR EGJB 191450Z 18020KT 7000 -SHRA FEW008 FEW014CB SCT016 BKN020 09/08 Q0974",
         "category": "MVFR",
         "windDirection": 180,
-        "windSpeedKt": 21,
+        "windSpeedKt": 20,
         "windGustKt": null,
-        "visibilityText": "9.0 km",
-        "ceilingFt": 2800,
+        "visibilityText": "7.0 km",
+        "ceilingFt": 2000,
         "temperatureC": 9,
         "dewpointC": 8,
         "qnhHpa": 974,
-        "cloudText": "FEW015 SCT018 BKN028",
+        "cloudText": "FEW008 FEW014 SCT016 BKN020",
         "weather": "-SHRA",
-        "observedUtc": 1797690000
+        "observedUtc": 1797691800
       },
       "taf": {
         "raw": "TAF EGJB 191358Z 1915/1924 19020KT 9999 FEW018 SCT020 TEMPO 1915/1918 18023G36KT PROB40 TEMPO 1915/1924 8000 SHRA BKN016TCU PROB30 TEMPO 1915/1924 4000 +TSRAGS BKN014CB BECMG 1918/1921 25015KT BECMG 1921/1924 31010KT",
@@ -92,19 +92,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 191420Z COR 18008KT 150V210 9999 VCSH SCT031 FEW035TCU 10/06 Q0977",
+        "raw": "METAR EGHI 191450Z 17007KT 130V200 9999 VCSH FEW023TCU SCT034 09/06 Q0977",
         "category": "VFR",
-        "windDirection": 180,
-        "windSpeedKt": 8,
+        "windDirection": 170,
+        "windSpeedKt": 7,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
-        "temperatureC": 10,
+        "temperatureC": 9,
         "dewpointC": 6,
         "qnhHpa": 977,
-        "cloudText": "SCT031 FEW035",
+        "cloudText": "FEW023 SCT034",
         "weather": "VCSH",
-        "observedUtc": 1797690000
+        "observedUtc": 1797691800
       },
       "taf": {
         "raw": "TAF EGHI 191400Z 1915/1924 VRB03KT 9999 FEW015 SCT030 TEMPO 1915/1924 6000 RA SHRA PROB30 TEMPO 1915/1923 3000 +SHRAGS BKN014 BKN020CB",
@@ -148,19 +148,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 191420Z 16007KT 9999 SCT021 09/05 Q0977",
+        "raw": "METAR EGNX 191450Z 13006KT 9999 FEW022 08/05 Q0977",
         "category": "VFR",
-        "windDirection": 160,
-        "windSpeedKt": 7,
+        "windDirection": 130,
+        "windSpeedKt": 6,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
-        "temperatureC": 9,
+        "temperatureC": 8,
         "dewpointC": 5,
         "qnhHpa": 977,
-        "cloudText": "SCT021",
+        "cloudText": "FEW022",
         "weather": "NOSIG",
-        "observedUtc": 1797690000
+        "observedUtc": 1797691800
       },
       "taf": {
         "raw": "TAF EGNX 191102Z 1912/2012 18010KT 9999 FEW045 BECMG 1915/1918 12005KT TEMPO 1920/2012 6000 BKN004 PROB40 2000/2011 0300 FG VV///",
