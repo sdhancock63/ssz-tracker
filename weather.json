@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-19T18:53:08.263046+00:00",
+  "generatedUtc": "2026-12-19T19:08:15.310867+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 191820Z 21012KT 9000 -SHRA SCT014 BKN022 09/07 Q0975",
-        "category": "MVFR",
+        "raw": "METAR EGJB 191850Z 21007KT 9999 -SHRA FEW008 SCT014 08/06 Q0975",
+        "category": "VFR",
         "windDirection": 210,
-        "windSpeedKt": 12,
+        "windSpeedKt": 7,
         "windGustKt": null,
-        "visibilityText": "9.0 km",
-        "ceilingFt": 2200,
-        "temperatureC": 9,
-        "dewpointC": 7,
+        "visibilityText": "10 km+",
+        "ceilingFt": null,
+        "temperatureC": 8,
+        "dewpointC": 6,
         "qnhHpa": 975,
-        "cloudText": "SCT014 BKN022",
+        "cloudText": "FEW008 SCT014",
         "weather": "-SHRA",
-        "observedUtc": 1797704400
+        "observedUtc": 1797706200
       },
       "taf": {
         "raw": "TAF EGJB 191702Z 1918/2003 19022G32KT 9999 FEW018 SCT020 BECMG 1918/1920 22015KT TEMPO 1918/2003 6000 SHRA BKN015CB PROB40 TEMPO 1918/1921 3000 +TSRAGS BKN006 BKN012CB BECMG 2000/2002 36010KT",
@@ -81,19 +81,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 191820Z AUTO 09008KT 9999 -RADZ SCT016/// BKN023/// BKN029/// //////TCU 08/07 Q0976",
+        "raw": "METAR EGHI 191850Z AUTO 12004KT 090V150 9999 BKN015/// BKN020/// //////TCU 08/08 Q0976",
         "category": "MVFR",
-        "windDirection": 90,
-        "windSpeedKt": 8,
+        "windDirection": 120,
+        "windSpeedKt": 4,
         "windGustKt": null,
         "visibilityText": "10 km+",
-        "ceilingFt": 2300,
+        "ceilingFt": 1500,
         "temperatureC": 8,
-        "dewpointC": 7,
+        "dewpointC": 8,
         "qnhHpa": 976,
-        "cloudText": "SCT016 BKN023 BKN029",
-        "weather": "-RA -DZ",
-        "observedUtc": 1797704400
+        "cloudText": "BKN015 BKN020",
+        "weather": "NOSIG",
+        "observedUtc": 1797706200
       },
       "taf": {
         "raw": "TAF EGHI 191705Z 1918/2003 VRB03KT 9999 FEW015 SCT030 TEMPO 1918/1924 6000 RA SHRA PROB30 TEMPO 1918/1923 3000 +SHRAGS BKN014 BKN020CB PROB30 TEMPO 2000/2003 6000 SHRA",
@@ -148,7 +148,7 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 191820Z 10005KT CAVOK 04/03 Q0980",
+        "raw": "METAR EGNX 191850Z 10005KT 070V150 CAVOK 04/03 Q0980",
         "category": "VFR",
         "windDirection": 100,
         "windSpeedKt": 5,
@@ -160,7 +160,7 @@
         "qnhHpa": 980,
         "cloudText": "SKC",
         "weather": "NOSIG",
-        "observedUtc": 1797704400
+        "observedUtc": 1797706200
       },
       "taf": {
         "raw": "TAF EGNX 191701Z 1918/2018 12005KT 9999 FEW025 TEMPO 1920/2012 6000 BKN004 PROB30 1920/1924 3000 BR BKN001 PROB40 2000/2012 0300 FG BKN000 PROB30 TEMPO 2015/2018 BKN014",
