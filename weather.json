@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-22T18:23:51.066419+00:00",
+  "generatedUtc": "2026-12-22T18:38:59.192534+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 221750Z 31010KT 9999 FEW027 09/03 Q1018",
+        "raw": "METAR EGJB 221820Z 30007KT 9999 FEW026 09/04 Q1018",
         "category": "VFR",
-        "windDirection": 310,
-        "windSpeedKt": 10,
+        "windDirection": 300,
+        "windSpeedKt": 7,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
         "temperatureC": 9,
-        "dewpointC": 3,
+        "dewpointC": 4,
         "qnhHpa": 1018,
-        "cloudText": "FEW027",
+        "cloudText": "FEW026",
         "weather": "NOSIG",
-        "observedUtc": 1797961800
+        "observedUtc": 1797963600
       },
       "taf": {
         "raw": "TAF EGJB 221653Z 2218/2303 32010KT 9999 FEW020 BKN050 BECMG 2222/2224 26012KT PROB40 TEMPO 2301/2303 8000 -RA BKN010",
@@ -59,19 +59,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 221750Z AUTO 26005KT 9999 NCD 06/03 Q1016",
+        "raw": "METAR EGHI 221820Z AUTO VRB02KT 9999 NCD 06/03 Q1017",
         "category": "VFR",
-        "windDirection": 260,
-        "windSpeedKt": 5,
+        "windDirection": "VRB",
+        "windSpeedKt": 2,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
         "temperatureC": 6,
         "dewpointC": 3,
-        "qnhHpa": 1016,
+        "qnhHpa": 1017,
         "cloudText": "SKC",
         "weather": "NOSIG",
-        "observedUtc": 1797961800
+        "observedUtc": 1797963600
       },
       "taf": {
         "raw": "TAF EGHI 221701Z 2218/2303 24004KT CAVOK PROB30 2218/2223 8000 BECMG 2301/2303 BKN040",
@@ -115,10 +115,10 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 221750Z 22007KT CAVOK 05/03 Q1014",
+        "raw": "METAR EGNX 221820Z 22005KT CAVOK 05/03 Q1014",
         "category": "VFR",
         "windDirection": 220,
-        "windSpeedKt": 7,
+        "windSpeedKt": 5,
         "windGustKt": null,
         "visibilityText": "CAVOK",
         "ceilingFt": null,
@@ -127,7 +127,7 @@
         "qnhHpa": 1014,
         "cloudText": "SKC",
         "weather": "NOSIG",
-        "observedUtc": 1797961800
+        "observedUtc": 1797963600
       },
       "taf": {
         "raw": "TAF EGNX 221657Z 2218/2318 24007KT 9999 FEW025 TEMPO 2300/2303 8000 -RA PROB30 TEMPO 2300/2303 RA TEMPO 2302/2307 BKN010 PROB30 TEMPO 2303/2307 24015G28KT BKN006 TEMPO 2307/2318 25018G32KT",
