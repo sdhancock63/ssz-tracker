@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-23T18:09:19.106786+00:00",
+  "generatedUtc": "2026-12-23T18:24:51.569440+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 231750Z 25020KT 9999 BKN004 12/11 Q1025",
-        "category": "LIFR",
+        "raw": "METAR EGJB 231820Z 25016KT 9999 SCT004 12/11 Q1026",
+        "category": "VFR",
         "windDirection": 250,
-        "windSpeedKt": 20,
+        "windSpeedKt": 16,
         "windGustKt": null,
         "visibilityText": "10 km+",
-        "ceilingFt": 400,
+        "ceilingFt": null,
         "temperatureC": 12,
         "dewpointC": 11,
-        "qnhHpa": 1025,
-        "cloudText": "BKN004",
+        "qnhHpa": 1026,
+        "cloudText": "SCT004",
         "weather": "NOSIG",
-        "observedUtc": 1798048200
+        "observedUtc": 1798050000
       },
       "taf": {
         "raw": "TAF EGJB 231703Z 2318/2403 26015KT 7000 BKN008 PROB30 TEMPO 2318/2403 25015G26KT SCT012 PROB40 TEMPO 2319/2403 BKN004",
