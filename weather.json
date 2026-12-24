@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-24T10:03:09.686479+00:00",
+  "generatedUtc": "2026-12-24T10:18:17.229026+00:00",
   "airports": {
     "EGJB": {
       "metar": {
@@ -174,11 +174,11 @@
         "observedUtc": 1798105800
       },
       "taf": {
-        "raw": "TAF AMD EGNX 240833Z 2408/2506 22015KT 9999 FEW015 TEMPO 2408/2418 23020G30KT PROB30 TEMPO 2408/2409 7000 BKN012 TEMPO 2412/2418 7000 -RADZ BKN012 PROB30 TEMPO 2412/2417 BKN009 PROB30 TEMPO 2418/2506 24018G28KT PROB30 TEMPO 2504/2506 6000 -RADZ BKN014",
-        "issuedUtc": "2026-12-24T08:33:00.000Z",
+        "raw": "TAF AMD EGNX 241001Z 2410/2506 22015KT 9999 FEW015 TEMPO 2410/2418 23020G30KT 7000 -RADZ BKN012 PROB30 TEMPO 2412/2417 BKN009 PROB30 TEMPO 2418/2506 24018G28KT PROB30 TEMPO 2504/2506 6000 -RADZ BKN014",
+        "issuedUtc": "2026-12-24T10:01:00.000Z",
         "periods": [
           {
-            "timeLabel": "24/0800Z",
+            "timeLabel": "24/1000Z",
             "category": "VFR",
             "windDirection": 220,
             "windSpeedKt": 15,
@@ -189,33 +189,11 @@
             "change": null
           },
           {
-            "timeLabel": "24/0800Z",
-            "category": "VFR",
+            "timeLabel": "24/1000Z",
+            "category": "MVFR",
             "windDirection": 230,
             "windSpeedKt": 20,
             "windGustKt": 30,
-            "visibilityText": "",
-            "ceilingFt": null,
-            "weather": "SKC",
-            "change": "TEMPO"
-          },
-          {
-            "timeLabel": "24/0800Z",
-            "category": "MVFR",
-            "windDirection": null,
-            "windSpeedKt": null,
-            "windGustKt": null,
-            "visibilityText": "7.0 km",
-            "ceilingFt": 1200,
-            "weather": "BKN012",
-            "change": "TEMPO"
-          },
-          {
-            "timeLabel": "24/1200Z",
-            "category": "MVFR",
-            "windDirection": null,
-            "windSpeedKt": null,
-            "windGustKt": null,
             "visibilityText": "7.0 km",
             "ceilingFt": 1200,
             "weather": "-RA -DZ",
