@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-25T08:50:39.926022+00:00",
+  "generatedUtc": "2026-12-25T09:05:49.197513+00:00",
   "airports": {
     "EGJB": {
       "metar": {
@@ -70,19 +70,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 250820Z AUTO 22005KT 2700 -DZ BKN006 OVC010 12/11 Q1025",
+        "raw": "METAR EGHI 250850Z AUTO 22007KT 9999 -RADZ BKN008 OVC012 12/11 Q1026 RERA",
         "category": "IFR",
         "windDirection": 220,
-        "windSpeedKt": 5,
+        "windSpeedKt": 7,
         "windGustKt": null,
-        "visibilityText": "2700 m",
-        "ceilingFt": 600,
+        "visibilityText": "10 km+",
+        "ceilingFt": 800,
         "temperatureC": 12,
         "dewpointC": 11,
-        "qnhHpa": 1025,
-        "cloudText": "BKN006 OVC010",
-        "weather": "-DZ",
-        "observedUtc": 1798186800
+        "qnhHpa": 1026,
+        "cloudText": "BKN008 OVC012",
+        "weather": "-RA -DZ",
+        "observedUtc": 1798188600
       },
       "taf": {
         "raw": "TAF EGHI 250802Z 2509/2518 22008KT 9999 SCT020 PROB30 TEMPO 2509/2515 6000 -RADZ BKN008 PROB30 TEMPO 2515/2518 4000 DZ BR BKN003",
@@ -126,19 +126,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 250820Z 21014KT 9999 FEW015 BKN020 12/10 Q1021",
-        "category": "MVFR",
-        "windDirection": 210,
-        "windSpeedKt": 14,
+        "raw": "METAR EGNX 250850Z 20012KT 9999 SCT021 11/10 Q1021",
+        "category": "VFR",
+        "windDirection": 200,
+        "windSpeedKt": 12,
         "windGustKt": null,
         "visibilityText": "10 km+",
-        "ceilingFt": 2000,
-        "temperatureC": 12,
+        "ceilingFt": null,
+        "temperatureC": 11,
         "dewpointC": 10,
         "qnhHpa": 1021,
-        "cloudText": "FEW015 BKN020",
+        "cloudText": "SCT021",
         "weather": "NOSIG",
-        "observedUtc": 1798186800
+        "observedUtc": 1798188600
       },
       "taf": {
         "raw": "TAF EGNX 250454Z 2506/2606 22015KT 9999 SCT025 PROB30 TEMPO 2506/2509 6000 -RADZ BKN009 PROB30 TEMPO 2518/2606 6000 -RADZ BKN008 PROB30 TEMPO 2604/2606 23018G28KT",
