@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-25T21:12:25.656297+00:00",
+  "generatedUtc": "2026-12-25T21:27:32.790799+00:00",
   "airports": {
     "EGJB": {
       "metar": {
@@ -70,19 +70,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 252050Z AUTO 21008KT 3200 RADZ SCT006 BKN010 BKN016 12/11 Q1028",
+        "raw": "METAR EGHI 252120Z AUTO 21008KT 9999 -RA OVC007 12/11 Q1028 RERA",
         "category": "IFR",
         "windDirection": 210,
         "windSpeedKt": 8,
         "windGustKt": null,
-        "visibilityText": "3200 m",
-        "ceilingFt": 1000,
+        "visibilityText": "10 km+",
+        "ceilingFt": 700,
         "temperatureC": 12,
         "dewpointC": 11,
         "qnhHpa": 1028,
-        "cloudText": "SCT006 BKN010 BKN016",
-        "weather": "RA DZ",
-        "observedUtc": 1798231800
+        "cloudText": "OVC007",
+        "weather": "-RA",
+        "observedUtc": 1798233600
       },
       "taf": {
         "raw": "TAF EGHI 251956Z 2521/2606 22008KT 9999 SCT015 TEMPO 2521/2606 BKN012 PROB30 TEMPO 2521/2603 4000 DZ BR BKN003 PROB30 TEMPO 2603/2606 23015G25KT",
@@ -137,19 +137,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 252050Z 20012KT 9999 FEW018 11/10 Q1023",
+        "raw": "METAR EGNX 252120Z 19013KT 9999 FEW019 11/10 Q1023",
         "category": "VFR",
-        "windDirection": 200,
-        "windSpeedKt": 12,
+        "windDirection": 190,
+        "windSpeedKt": 13,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
         "temperatureC": 11,
         "dewpointC": 10,
         "qnhHpa": 1023,
-        "cloudText": "FEW018",
+        "cloudText": "FEW019",
         "weather": "NOSIG",
-        "observedUtc": 1798231800
+        "observedUtc": 1798233600
       },
       "taf": {
         "raw": "TAF EGNX 251656Z 2518/2618 22015KT 9999 SCT022 PROB30 TEMPO 2518/2606 6000 -RADZ BKN008 PROB30 TEMPO 2604/2610 23018G28KT PROB30 TEMPO 2610/2613 24020G30KT 6000 RA -RADZ BKN014 TEMPO 2613/2618 6000 RA -RADZ BKN014 PROB40 TEMPO 2613/2618 25020G30KT 3000 +RA BKN008 BECMG 2615/2618 27010KT",
