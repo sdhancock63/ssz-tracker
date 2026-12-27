@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-27T08:08:29.590065+00:00",
+  "generatedUtc": "2026-12-27T08:23:39.698376+00:00",
   "airports": {
     "EGJB": {
       "metar": {
@@ -18,13 +18,13 @@
         "observedUtc": 1798357800
       },
       "taf": {
-        "raw": "TAF AMD EGJB 270741Z 2707/2715 28014KT 9999 FEW018 SCT028 PROB40 TEMPO 2707/2711 26018G30KT 6000 SHRA BKN010 PROB30 TEMPO 2707/2709 4000 +SHRA BKN005",
-        "issuedUtc": "2026-12-27T07:41:00.000Z",
+        "raw": "TAF EGJB 270757Z 2709/2718 29014KT 9999 FEW018 SCT028 PROB30 TEMPO 2709/2711 30018G30KT 4000 SHRA BKN005",
+        "issuedUtc": "2026-12-27T07:57:00.000Z",
         "periods": [
           {
-            "timeLabel": "27/0700Z",
+            "timeLabel": "27/0900Z",
             "category": "VFR",
-            "windDirection": 280,
+            "windDirection": 290,
             "windSpeedKt": 14,
             "windGustKt": null,
             "visibilityText": "10 km+",
@@ -33,25 +33,14 @@
             "change": null
           },
           {
-            "timeLabel": "27/0700Z",
-            "category": "MVFR",
-            "windDirection": 260,
+            "timeLabel": "27/0900Z",
+            "category": "IFR",
+            "windDirection": 300,
             "windSpeedKt": 18,
             "windGustKt": 30,
-            "visibilityText": "6.0 km",
-            "ceilingFt": 1000,
-            "weather": "SHRA",
-            "change": "TEMPO"
-          },
-          {
-            "timeLabel": "27/0700Z",
-            "category": "IFR",
-            "windDirection": null,
-            "windSpeedKt": null,
-            "windGustKt": null,
             "visibilityText": "4000 m",
             "ceilingFt": 500,
-            "weather": "+SHRA",
+            "weather": "SHRA",
             "change": "TEMPO"
           }
         ]
@@ -74,22 +63,22 @@
         "observedUtc": 1798357800
       },
       "taf": {
-        "raw": "TAF EGHI 270502Z 2706/2715 24007KT 9999 SCT025 PROB40 TEMPO 2706/2714 8000 -SHRA",
-        "issuedUtc": "2026-12-27T05:02:00.000Z",
+        "raw": "TAF EGHI 270802Z 2709/2718 26007KT 9999 FEW025 PROB40 TEMPO 2709/2714 8000 -SHRA TEMPO 2717/2718 BKN012",
+        "issuedUtc": "2026-12-27T08:02:00.000Z",
         "periods": [
           {
-            "timeLabel": "27/0600Z",
+            "timeLabel": "27/0900Z",
             "category": "VFR",
-            "windDirection": 240,
+            "windDirection": 260,
             "windSpeedKt": 7,
             "windGustKt": null,
             "visibilityText": "10 km+",
             "ceilingFt": null,
-            "weather": "SCT025",
+            "weather": "FEW025",
             "change": null
           },
           {
-            "timeLabel": "27/0600Z",
+            "timeLabel": "27/0900Z",
             "category": "MVFR",
             "windDirection": null,
             "windSpeedKt": null,
@@ -97,6 +86,17 @@
             "visibilityText": "8.0 km",
             "ceilingFt": null,
             "weather": "-SHRA",
+            "change": "TEMPO"
+          },
+          {
+            "timeLabel": "27/1700Z",
+            "category": "MVFR",
+            "windDirection": null,
+            "windSpeedKt": null,
+            "windGustKt": null,
+            "visibilityText": "",
+            "ceilingFt": 1200,
+            "weather": "BKN012",
             "change": "TEMPO"
           }
         ]
