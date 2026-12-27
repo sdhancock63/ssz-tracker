@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-27T07:53:19.882606+00:00",
+  "generatedUtc": "2026-12-27T08:08:29.590065+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 270720Z 27011KT 9999 VCSH FEW003 BKN007 11/10 Q1022",
+        "raw": "METAR EGJB 270750Z 26016KT 8000 VCSH FEW004 BKN008 11/10 Q1022 RERA",
         "category": "IFR",
-        "windDirection": 270,
-        "windSpeedKt": 11,
+        "windDirection": 260,
+        "windSpeedKt": 16,
         "windGustKt": null,
-        "visibilityText": "10 km+",
-        "ceilingFt": 700,
+        "visibilityText": "8.0 km",
+        "ceilingFt": 800,
         "temperatureC": 11,
         "dewpointC": 10,
         "qnhHpa": 1022,
-        "cloudText": "FEW003 BKN007",
+        "cloudText": "FEW004 BKN008",
         "weather": "VCSH",
-        "observedUtc": 1798356000
+        "observedUtc": 1798357800
       },
       "taf": {
         "raw": "TAF AMD EGJB 270741Z 2707/2715 28014KT 9999 FEW018 SCT028 PROB40 TEMPO 2707/2711 26018G30KT 6000 SHRA BKN010 PROB30 TEMPO 2707/2709 4000 +SHRA BKN005",
@@ -59,19 +59,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 270720Z AUTO 26004KT 230V300 9999 NCD 05/05 Q1020",
+        "raw": "METAR EGHI 270750Z AUTO 26005KT 9999 NCD 06/05 Q1020",
         "category": "VFR",
         "windDirection": 260,
-        "windSpeedKt": 4,
+        "windSpeedKt": 5,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
-        "temperatureC": 5,
+        "temperatureC": 6,
         "dewpointC": 5,
         "qnhHpa": 1020,
         "cloudText": "SKC",
         "weather": "NOSIG",
-        "observedUtc": 1798356000
+        "observedUtc": 1798357800
       },
       "taf": {
         "raw": "TAF EGHI 270502Z 2706/2715 24007KT 9999 SCT025 PROB40 TEMPO 2706/2714 8000 -SHRA",
@@ -104,19 +104,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 270720Z 23010KT CAVOK 04/03 Q1016",
+        "raw": "METAR EGNX 270750Z 24010KT CAVOK 04/02 Q1017",
         "category": "VFR",
-        "windDirection": 230,
+        "windDirection": 240,
         "windSpeedKt": 10,
         "windGustKt": null,
         "visibilityText": "CAVOK",
         "ceilingFt": null,
         "temperatureC": 4,
-        "dewpointC": 3,
-        "qnhHpa": 1016,
+        "dewpointC": 2,
+        "qnhHpa": 1017,
         "cloudText": "SKC",
         "weather": "NOSIG",
-        "observedUtc": 1798356000
+        "observedUtc": 1798357800
       },
       "taf": {
         "raw": "TAF EGNX 270501Z 2706/2806 23012KT 9999 FEW045 PROB30 TEMPO 2706/2711 7000 SHRA TEMPO 2715/2806 25020G30KT PROB40 TEMPO 2715/2719 8000 -RA BKN014 PROB30 TEMPO 2803/2806 8000 -SHRA",
