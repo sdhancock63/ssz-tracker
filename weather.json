@@ -1,9 +1,9 @@
 {
-  "generatedUtc": "2026-12-30T15:20:46.925219+00:00",
+  "generatedUtc": "2026-12-30T15:35:54.130830+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 301450Z 26018KT 9999 VCSH FEW021 10/05 Q1002",
+        "raw": "METAR EGJB 301520Z 26018KT 9999 VCSH FEW023 10/04 Q1002",
         "category": "VFR",
         "windDirection": 260,
         "windSpeedKt": 18,
@@ -11,11 +11,11 @@
         "visibilityText": "10 km+",
         "ceilingFt": null,
         "temperatureC": 10,
-        "dewpointC": 5,
+        "dewpointC": 4,
         "qnhHpa": 1002,
-        "cloudText": "FEW021",
+        "cloudText": "FEW023",
         "weather": "VCSH",
-        "observedUtc": 1798642200
+        "observedUtc": 1798644000
       },
       "taf": {
         "raw": "TAF EGJB 301402Z 3015/3024 25016G30KT 9999 FEW015 BKN028 TEMPO 3015/3024 6000 SHRA BKN012TCU PROB30 TEMPO 3018/3024 28024G40KT 3000 +SHRAGS BKN014CB",
@@ -59,19 +59,19 @@
     },
     "EGHI": {
       "metar": {
-        "raw": "METAR EGHI 301450Z 26006KT 220V290 9999 FEW016 SCT024TCU 09/06 Q1000",
+        "raw": "METAR EGHI 301520Z 24010KT 9999 VCSH SCT022 09/04 Q0999",
         "category": "VFR",
-        "windDirection": 260,
-        "windSpeedKt": 6,
+        "windDirection": 240,
+        "windSpeedKt": 10,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
         "temperatureC": 9,
-        "dewpointC": 6,
-        "qnhHpa": 1000,
-        "cloudText": "FEW016 SCT024",
-        "weather": "NOSIG",
-        "observedUtc": 1798642200
+        "dewpointC": 4,
+        "qnhHpa": 999,
+        "cloudText": "SCT022",
+        "weather": "VCSH",
+        "observedUtc": 1798644000
       },
       "taf": {
         "raw": "TAF EGHI 301358Z 3015/3024 24012KT 9999 FEW025 SCT030 PROB30 TEMPO 3015/3024 7000 SHRA",
@@ -104,19 +104,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 301450Z 21013KT 9999 FEW022 SCT031 07/02 Q0995",
+        "raw": "METAR EGNX 301520Z 21010KT 9999 SCT026 07/02 Q0995",
         "category": "VFR",
         "windDirection": 210,
-        "windSpeedKt": 13,
+        "windSpeedKt": 10,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
         "temperatureC": 7,
         "dewpointC": 2,
         "qnhHpa": 995,
-        "cloudText": "FEW022 SCT031",
+        "cloudText": "SCT026",
         "weather": "NOSIG",
-        "observedUtc": 1798642200
+        "observedUtc": 1798644000
       },
       "taf": {
         "raw": "TAF EGNX 301058Z 3012/3112 22012KT 9999 FEW020 TEMPO 3012/3021 7000 SHRA PROB30 TEMPO 3012/3021 3000 +SHRA PROB30 TEMPO 3021/3101 23015G25KT 8000 -SHRA TEMPO 3102/3112 7000 SHRA PROB30 TEMPO 3102/3112 25015G27KT 3500 +SHRA BKN008 BECMG 3108/3111 28012KT",
