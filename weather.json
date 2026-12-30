@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2026-12-30T07:25:15.570609+00:00",
+  "generatedUtc": "2026-12-30T07:40:32.343941+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 300650Z 27009KT 8000 -RADZ SCT005 BKN016 10/10 Q1007 RERA REDZ",
+        "raw": "METAR EGJB 300720Z 26011KT 8000 RA FEW005 SCT008 BKN046 10/10 Q1008",
         "category": "MVFR",
-        "windDirection": 270,
-        "windSpeedKt": 9,
+        "windDirection": 260,
+        "windSpeedKt": 11,
         "windGustKt": null,
         "visibilityText": "8.0 km",
-        "ceilingFt": 1600,
+        "ceilingFt": 4600,
         "temperatureC": 10,
         "dewpointC": 10,
-        "qnhHpa": 1007,
-        "cloudText": "SCT005 BKN016",
-        "weather": "-RA -DZ",
-        "observedUtc": 1798613400
+        "qnhHpa": 1008,
+        "cloudText": "FEW005 SCT008 BKN046",
+        "weather": "RA",
+        "observedUtc": 1798615200
       },
       "taf": {
         "raw": "TAF EGJB 300454Z 3006/3015 22020KT 9999 -RA FEW005 BKN010 TEMPO 3006/3009 23022G33KT 6000 RADZ BKN005 PROB30 TEMPO 3006/3009 3000 +RA BKN001 BKN010TCU BECMG 3006/3009 27015KT 9999 NSW SCT008 BKN018 PROB30 TEMPO 3010/3015 27018G28KT 6000 SHRA BKN012TCU",
@@ -126,19 +126,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 300650Z 21009KT CAVOK 06/02 Q1001",
+        "raw": "METAR EGNX 300720Z 21008KT CAVOK 06/02 Q1000",
         "category": "VFR",
         "windDirection": 210,
-        "windSpeedKt": 9,
+        "windSpeedKt": 8,
         "windGustKt": null,
         "visibilityText": "CAVOK",
         "ceilingFt": null,
         "temperatureC": 6,
         "dewpointC": 2,
-        "qnhHpa": 1001,
+        "qnhHpa": 1000,
         "cloudText": "SKC",
         "weather": "NOSIG",
-        "observedUtc": 1798613400
+        "observedUtc": 1798615200
       },
       "taf": {
         "raw": "TAF EGNX 300456Z 3006/3106 23012KT 9999 FEW020 PROB30 TEMPO 3006/3012 8000 -SHRA TEMPO 3012/3021 7000 SHRA PROB30 TEMPO 3012/3021 3000 +SHRA BKN014 BKN022CB PROB30 TEMPO 3021/3101 22015G25KT 8000 -SHRA TEMPO 3101/3106 7000 SHRA PROB30 TEMPO 3101/3106 24015G27KT 4000 +SHRA BKN008 BKN015CB",
