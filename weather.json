@@ -1,21 +1,21 @@
 {
-  "generatedUtc": "2027-01-02T10:55:22.442322+00:00",
+  "generatedUtc": "2027-01-02T11:10:29.046909+00:00",
   "airports": {
     "EGJB": {
       "metar": {
-        "raw": "METAR EGJB 021020Z 32012KT 9999 FEW025 08/02 Q1002",
+        "raw": "METAR EGJB 021050Z 31012KT 9999 FEW025 07/01 Q1002",
         "category": "VFR",
-        "windDirection": 320,
+        "windDirection": 310,
         "windSpeedKt": 12,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
-        "temperatureC": 8,
-        "dewpointC": 2,
+        "temperatureC": 7,
+        "dewpointC": 1,
         "qnhHpa": 1002,
         "cloudText": "FEW025",
         "weather": "NOSIG",
-        "observedUtc": 1798885200
+        "observedUtc": 1798887000
       },
       "taf": {
         "raw": "TAF EGJB 020759Z 0209/0218 31012KT 9999 FEW025 SCT035 PROB40 TEMPO 0209/0218 32015G25KT 8000 SHRAGS BKN022TCU PROB30 TEMPO 0209/0218 32020G35KT 4000 +SHRAGS BKN014CB",
@@ -104,19 +104,19 @@
     },
     "EGNX": {
       "metar": {
-        "raw": "METAR EGNX 021020Z 27007KT 9999 6000N NSC 01/00 Q0999",
+        "raw": "METAR EGNX 021050Z 28007KT 9999 6000NE NSC 02/01 Q1000",
         "category": "VFR",
-        "windDirection": 270,
+        "windDirection": 280,
         "windSpeedKt": 7,
         "windGustKt": null,
         "visibilityText": "10 km+",
         "ceilingFt": null,
-        "temperatureC": 1,
-        "dewpointC": 0,
-        "qnhHpa": 999,
+        "temperatureC": 2,
+        "dewpointC": 1,
+        "qnhHpa": 1000,
         "cloudText": "SKC",
         "weather": "NOSIG",
-        "observedUtc": 1798885200
+        "observedUtc": 1798887000
       },
       "taf": {
         "raw": "TAF AMD EGNX 020801Z 0208/0306 28008KT 0300 FZFG BKN001 BECMG 0208/0211 9999 NSW FEW020 BECMG 0302/0305 22012KT TEMPO 0304/0306 24016G28KT 7000 RA BKN010 PROB40 TEMPO 0305/0306 2500 RASN BKN007",
